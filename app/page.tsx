@@ -351,7 +351,7 @@ export default function Portfolio() {
                     </p>
                   </div>
                   <div className="border-t border-border pt-4">
-                    <h3 className="font-mono font-bold text-primary text-lg">bachelor of technology,  CSE-AIML</h3>
+                    <h3 className="font-mono font-bold text-primary text-lg">Bachelor of technology,  CSE-AIML</h3>
                     <p className="text-accent font-mono">Vignana Bharathi Institute of Technoly</p>
                     <p className="text-muted-foreground font-mono text-sm">
                     CGPA: 8.45/10
@@ -365,7 +365,7 @@ export default function Portfolio() {
         </section>
 
         <section>
-          <SectionHeader title="Blog" subtitle="Technical writings " />
+          <SectionHeader title="Blogs" subtitle="Technical writings " />
           <div className="space-y-6">
             {[
               {
@@ -374,6 +374,48 @@ export default function Portfolio() {
                 readTime: "15 min read",
                 tags: ["Automatic Speech Recognition", "Viterbi algorithm", "Expectations"],
                 href: 'https://neeraj-pola.github.io/CTC/'
+              },
+              
+            ].map((blog, i) => (
+              <div key={blog.title} className="hover-item">
+                <Card className="floating" style={{ animationDelay: `${i * 0.1}s` }}>
+                  <CardHeader>
+                    <div className="flex justify-between items-start">
+                      <div className="flex-1">
+                        <CardTitle className="text-primary font-mono text-lg hover:text-accent transition-colors cursor-pointer">
+                          {blog.title}
+                        </CardTitle>
+                        <p className="text-muted-foreground font-mono text-sm mt-2">{blog.description}</p>
+                      </div>
+                      <a href={blog.href}><ExternalLink className="h-5 w-5 text-primary hover:text-accent transition-colors cursor-pointer ml-4" /></a>
+                    </div>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="flex items-center justify-between">
+                      <div className="flex flex-wrap gap-2">
+                        {blog.tags.map((tag) => (
+                          <Badge key={tag} variant="secondary" className="text-xs font-mono hover-badge">
+                            {tag}
+                          </Badge>
+                        ))}
+                      </div>
+                      <div className="text-muted-foreground font-mono text-xs">
+                        • {blog.readTime}
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
+            ))}
+          </div>
+          <div className="space-y-6">
+            {[
+              {
+                title: "Retrieval-Augmented Generation",
+                description: "Deep dive into the working of RAGs and their need along with a code-along to get you ready",
+                readTime: "12 min read",
+                tags: ["RAG", "Artificial Intelligence", "Architecture"],
+                href: 'https://neeraj-pola.github.io/RAG/'
               },
               
             ].map((blog, i) => (
@@ -458,8 +500,8 @@ export default function Portfolio() {
           <div className="space-y-6">
             {[
               {
-                title: "Best Paper Award - ICML 2023",
-                description: "Surya Namaskar with Real-Time Feedback using MediaPipe” published in the Journal of Emerging Technologies and Innovative Research (JETIR), Volume 11 Issue 4.",
+                title: "Surya Namaskar with Real-Time Feedback using MediaPipe",
+                description: "Published in the Journal of Emerging Technologies and Innovative Research (JETIR), Volume 11 Issue 4.",
                 category: "Research",
                 date: "April 2024",
                 impact: "Impact factor of 7.95 (Google Scholar)",
