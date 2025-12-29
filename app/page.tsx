@@ -102,6 +102,17 @@ export default function Portfolio() {
 
   const experience = [
     {
+      role: "Machine Learning Engineer",
+      company: "Media Sales Plus Inc, Buffalo, NY",
+      period: "Aug 2025 - Dec 2025",
+      description: "As a capstone project, I got the opportunity to work with MSP",
+      achievements: [
+        "Architected and deployed a production-grade NLP system leveraging spaCy NER, rule-based supervision, regex pipelines, entity normalization, and linguistic feature engineering to convert unstructured text into high-fidelity structured outputs with full correction traceability.",
+        "Built end-to-end data pipelines with automated validation, error detection, profanity screening, and relationship extraction, improving overall processing accuracy from ~95% to ~98% while enabling scalable analytics and downstream data consumption.",
+        "Reduced manual processing time from ~60 minutes to 5 minutes per document (12× productivity gain) by automating editorial workflows and deployed the system as a Flask-based service on Azure App Service, ensuring reliability, scalability, and low-latency access in production."
+      ]
+    },
+    {
       role: "Artificial Intelligence Intern",
       company: "Center for Artificial Intelligence and Robotics, DRDO",
       period: "Oct 2023 - Mar 2024",
@@ -136,7 +147,7 @@ export default function Portfolio() {
     },
     {
       role: "Machine Learning Engineer",
-      company: "EpsilonPi",
+      company: "EpsilonPi [A club in undergrad]",
       period: "Aug 2022 - Oct 2023",
       description: "Worked on machine learning applications with focus on optimization and deep learning",
       achievements: [
